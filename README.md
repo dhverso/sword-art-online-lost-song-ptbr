@@ -1,4 +1,4 @@
-![Sword Art Online: Lost Song — Tradução PT-BR](imagens/banner.png)
+![Sword Art Online: Lost Song — Tradução PT-BR](imagens/banner_v2.png)
 
 # ⚔️ Sword Art Online: Lost Song (PC) — Tradução PT-BR
 
@@ -28,8 +28,8 @@ fim desta página).*
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vêm o
-instalador, os arquivos da tradução e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** abaixo.
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). É um zip só, com o instalador para Windows, o
+instalador para Linux e Steam Deck e um guia `LEIA-ME.txt`. O passo a passo está em **💾 Instalação**, abaixo.
 
 ## 🎮 O que foi traduzido
 
@@ -65,55 +65,62 @@ São mais de 20 mil textos.
 Você precisa da sua **própria cópia** do **Sword Art Online: Lost Song** para **PC (Steam)**. **Este projeto não
 distribui o jogo.**
 
-- Feita e testada na versão **2.1.0** do jogo (compilação **3383128** da Steam), no Windows. Em outra versão, o
-  instalador avisa e tenta assim mesmo.
-- **Windows** de 64 bits, **Linux** ou **Steam Deck**.
-- Pelo menos **1,3 GB livres** no disco do jogo. É lá que ficam as cópias dos arquivos originais.
+- Pelo menos **300 MB livres** no disco do jogo. A tradução ocupa uns 70 MB.
+
+Feita e testada no Windows, na compilação **3383128** da Steam (versão **2.1.0** do jogo). No Linux, o instalador foi testado numa cópia de teste; no Steam Deck,
+**ainda não foi testado**.
 
 ## 💾 Instalação
 
-**Já tem uma versão antiga, instalada com o `Aplicar Traducao`?** Antes de tudo, na Steam: botão direito no jogo → *Propriedades* → *Arquivos
-instalados* → *Verificar integridade dos arquivos do jogo*, e espere acabar. Sem isso, só as legendas dos vídeos são
-instaladas, os textos continuam na versão que você tem, e o *Voltar ao original* só devolve os vídeos.
+**🖥️ Windows**
 
-1. Feche o jogo.
-2. Baixe o zip na página de [Releases](../../releases/latest) e extraia a pasta inteira, fora da pasta do jogo.
-3. Windows: abra **`Instalar a Tradução.exe`**. Linux e Steam Deck: abra **`instalar-linux`** (no Deck, na área de
-   trabalho).
-4. O instalador acha o jogo sozinho na Steam. Se não achar, ele pede a pasta do jogo (na Steam: botão direito no jogo →
-   *Gerenciar* → *Explorar arquivos locais*).
-5. Clique em **Instalar a tradução**. Ele confere os arquivos do jogo, guarda uma cópia do que vai trocar e instala.
-6. Deixe o idioma do jogo em **English (Inglês)** na Steam: botão direito no jogo → *Propriedades* → *Geral* →
-   *Idioma*. A tradução entra no lugar do inglês.
+1. **Feche o jogo.**
+2. Baixe o zip e extraia **tudo** numa pasta sua, nunca dentro da pasta do jogo.
+3. Abra o `Instalar (Windows)`. O Windows pode mostrar "O Windows protegeu o computador": clique em **Mais informações** e
+   em **Executar assim mesmo**.
+4. O instalador procura o jogo da Steam sozinho. Se não achar, ele abre uma janela para você escolher a pasta: na Steam, botão
+   direito no jogo → *Gerenciar* → *Explorar arquivos locais* mostra onde ela fica.
+5. Escolha **1** e espere a mensagem "Tradução instalada!".
+6. **Deixe o idioma do jogo em English (Inglês)** (na Steam, botão direito no jogo → *Propriedades* → *Idioma*): a tradução entra no lugar do
+   inglês. As vozes não mudam.
 
-- **O Windows pode mostrar "O Windows protegeu o computador"**, porque o programa é novo e não tem assinatura paga. Clique
-  em *Mais informações* e em *Executar assim mesmo*.
-- **Para atualizar:** abra o instalador da versão nova.
-- **Para voltar ao inglês:** abra o instalador de novo e clique em **Voltar ao original**. Outra opção é pedir à Steam para
-  *Verificar integridade dos arquivos do jogo*.
-- **A pasta `_traducao_ptbr`**, dentro da pasta do jogo, guarda as cópias dos originais. Não a apague: sem ela, só a Steam
-  devolve o jogo ao inglês. Ela sai sozinha quando você volta ao original.
-- Se a Steam atualizar o jogo, pode ser preciso instalar de novo.
+**🐧 Linux e Steam Deck**
 
-Saves do jogo em inglês funcionam normalmente.
+1. No Deck, aperte o botão Steam, vá em *Energia* e em *Mudar para a área de trabalho*.
+2. Baixe o zip e extraia tudo numa pasta sua, fora da pasta do jogo.
+3. Abra o `instalar (Linux).sh` com dois toques e escolha *Executar*. Se nada abrir: botão direito no arquivo →
+   *Propriedades* → *Permissões* → marque *É executável*.
+4. Se o jogo não for achado, escolha a pasta dele na janela.
+
+**Já tem uma versão antiga?** É só abrir o instalador novo e escolher **1**, sem verificar nada na Steam antes. No fim, ele apaga a cópia
+que a versão antiga guardou, que não é mais necessária.
+
+**Para voltar ao original**, abra o instalador de novo e escolha **2**.
+
+- Saves do jogo em inglês funcionam normalmente.
 
 ## 🔒 Segurança
 
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
-- O instalador não usa a internet e não coleta nada. Ele só altera os 7 arquivos que a tradução muda (3 de dados e 4
-  vídeos), confere cada um antes e depois, e guarda os originais. O executável do jogo não é tocado.
+- O instalador **não usa a internet** e não coleta nada. Ele confere o seu jogo e guarda uma cópia do que vai trocar.
+- Ele é um **script**: dá para abrir os arquivos da pasta `ferramentas` e ler tudo o que ele faz.
+- A tradução **não mexe no `SAOLS.exe`**: só troca arquivos de dados.
+- Faça backup dos seus saves antes de instalar.
 
 ## ❓ Não funcionou?
 
 | Sintoma | Causa provável |
 |---|---|
-| O instalador diz que os arquivos não são os originais | O jogo já tem outra tradução ou mod, ou a Steam o atualizou. Verifique a integridade na Steam e abra o instalador de novo. |
-| "Falta espaço no disco do jogo" | Libere espaço no disco em que o jogo está e tente de novo. |
-| "Os arquivos do jogo estão em uso" | Feche o jogo e qualquer outro programa que esteja usando a pasta dele (cópia de segurança, antivírus). A tela avança sozinha. |
-| Continua tudo em inglês | A tradução não foi instalada nessa cópia do jogo, ou a Steam restaurou os arquivos. Abra o instalador de novo: ele diz o que falta. |
-| Aparece outro idioma (espanhol, japonês...) | O idioma do jogo na Steam não está em *English (Inglês)*. Troque em *Propriedades* → *Geral* → *Idioma*. |
-| Algo em inglês depois de uma atualização do jogo | A atualização pode ter trocado os arquivos. Abra o instalador de novo; se continuar, abra uma issue. |
-| Travamento ou tela preta | Abra uma issue informando onde aconteceu. |
+| O instalador não acha o jogo | O jogo está fora do lugar padrão. Escolha a pasta dele na janela que abrir. |
+| O instalador diz que o jogo tem um mod ou foi atualizado | A tradução entra inteira ou não entra. Confira os arquivos do jogo pela Steam (veja abaixo) e tente de novo. |
+| O jogo continua em inglês | A Steam conferiu ou atualizou os arquivos e tirou a tradução, ou a instalação não terminou. Instale de novo. |
+| O jogo aparece em outro idioma | O idioma do jogo na Steam não está em English (Inglês). |
+| Travamento ou tela preta | Abra uma issue dizendo onde aconteceu. Dá para voltar ao original pelo instalador. |
+
+**Conferir os arquivos do jogo:** na Steam, botão direito no jogo → *Propriedades* → *Arquivos instalados* → *Verificar
+integridade dos arquivos*.
+
+Se a instalação parar no meio, abra o instalador de novo: ele continua de onde parou, e a opção 2 volta ao original.
 
 ## 🐞 Achou um erro?
 
@@ -125,7 +132,7 @@ capítulo ou lugar e, se puder, mande um print. Toda correção de português ta
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
 - **Fontes livres** usadas nas imagens traduzidas (licença OFL).
-- **Bibliotecas livres** do instalador: a lista e as licenças vão no zip, em `THIRD_PARTY_LICENSES.txt`.
+- **Instalador:** usa o [xdelta3](https://github.com/jmacd/xdelta-gpl), de Joshua MacDonald (GPL 2).
 
 **Como foi feita:** a tradução usou ferramentas de IA. Todo o texto foi traduzido a partir do inglês com o contexto da
 história e o jeito de falar de cada personagem, e testado no jogo. Se achar uma frase estranha, abra uma

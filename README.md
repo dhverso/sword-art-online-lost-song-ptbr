@@ -25,6 +25,8 @@ fim desta página).*
 | Tela de título | Cena da história com legenda em português |
 | ![Diálogo](imagens/fotos/03.jpg) | ![Tela de status](imagens/fotos/05.jpg) |
 | Diálogo com o grupo | Tela de status e equipamento |
+| ![Habilidades](imagens/fotos/11.jpg) | ![Troca de personagem](imagens/fotos/12.jpg) |
+| Habilidades | Troca de personagem |
 
 ## 📥 Download
 

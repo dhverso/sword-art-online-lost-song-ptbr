@@ -12,7 +12,7 @@ Tradução de fã do **Sword Art Online: Lost Song** (PC, Steam).
 **Tradução completa para o português do Brasil**, com história, diálogos, legendas das cenas, menus, missões,
 habilidades, magias, itens, armas, monstros, lugares e descrições em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Bandai Namco (veja o aviso legal no
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Bandai Namco (veja o aviso legal no
 fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -140,7 +140,7 @@ história e o jeito de falar de cada personagem, e testado no jogo. Se achar uma
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Bandai Namco, a Kadokawa ou qualquer outra empresa envolvida no jogo. O projeto
   não é oficial, nem aprovado ou apoiado por elas.
 - *Sword Art Online: Lost Song* e todos os nomes, marcas e personagens pertencem aos seus donos (©2014 REKI KAWAHARA /
